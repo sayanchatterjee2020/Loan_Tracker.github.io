@@ -1,0 +1,133 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #f0f0f0 !important;
+    background-repeat: no-repeat;
+    background-size: cover;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #7a5c1f;
+}
+/* Navbar =================================== */
+#navbar {
+    background-color: #f0f0f0;
+}
+
+.nav-logo {
+    width: 3rem;
+    height: 3rem;
+}
+
+.mid-logo {
+    height: 4rem;
+    width: 10rem;
+}
+
+.navbar i {
+    font-size: 1.5rem;
+}
+
+/* Add section ==================================== */
+.add-section{
+    border: 2px solid black;
+}
+input{
+    width: 100% !important;
+    border: none;
+    outline: none;
+    font-size: 16px;
+    padding: 8px;
+    width: 180px;
+    border: 2px solid black;
+    text-transform: capitalize;
+    box-sizing: border-box;
+}
+input:focus {
+    background: #e6e6e6;
+}
+.btn-div{
+    display: flex;
+    justify-content: center;
+}
+.add-btn {
+    margin-left: 1rem;
+    background: gold;
+    border: 3px solid black;
+    padding: 8px 15px;
+    font-weight: 800;
+    cursor: pointer;
+    box-shadow: 4px 4px black;
+    transition: all 0.1s;
+    width: 60%;
+}
+.add-btn:active {
+    box-shadow: 2px 2px black;
+    transform: translate(2px, 2px);
+}
+
+
+
+/* Search button ======================================= */
+#haga{
+    margin-top:1rem ;
+}
+.interest-box{
+    display: flex;
+    align-items: center;
+}
+
+.interest-box label{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    cursor: pointer;
+    font-size: 1rem;
+    margin: 0;
+}
+
+.interest-box input[type="checkbox"]{
+    width: 120px;
+    height: 20px;
+    margin: 0;
+}
+
+
+
+
+
+/* Student list ========================================*/
+.loan-card {
+    border: 2px solid black;
+    margin: 1rem;
+    padding: 1rem;
+}
+
+.loan-card h3{
+    color: rgb(78, 78, 78);
+    font-size: 2.5rem;
+    text-transform: uppercase;
+}
+.loan-card p{
+    color:#7a5c1f;
+    font-size: 1.7rem;
+    font-weight: bold;
+    
+}
+
+.loan-card button {
+    margin-left: 1rem;
+    background: rgb(187, 255, 0);
+    border: 3px solid black;
+    padding: 8px 15px;
+    font-weight: 800;
+    cursor: pointer;
+    box-shadow: 4px 4px black;
+    transition: all 0.1s;
+    width: 100%;
+    margin: auto;
+}
+
